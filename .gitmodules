@@ -1,0 +1,4 @@
+[submodule "src/models"]
+	path = src/models
+	url = git@bitbucket.org:kuboco/supi-models.git
+

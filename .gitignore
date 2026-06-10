@@ -1,0 +1,4 @@
+.qodo
+/node_modulessrc/credentials/
+environments/.env.*
+cert/*.pem
